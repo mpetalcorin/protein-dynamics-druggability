@@ -9,7 +9,9 @@ A multi-page Streamlit application for prioritising dynamic, cryptic and alloste
 - Mutation-sensitivity evidence
 - Residue-network / allosteric communication features
 - Transparent multi-evidence druggability scoring
+
 <img width="1448" height="1086" alt="Protein Dynamics Druggability" src="https://github.com/user-attachments/assets/7879c65a-5e1b-4621-99bd-754f55abc8e6" />
+
 ## Scientific intent
 
 The app is a hypothesis-generation and prioritisation platform. It does **not** claim that a high score proves an allosteric site or a druggable pocket. High-ranking regions should be validated using orthogonal computation and experiment.
